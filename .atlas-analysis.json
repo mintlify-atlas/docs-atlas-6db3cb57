@@ -1,0 +1,156 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "RTX Path Tracing",
+  "projectDescription": "Real-time path tracing SDK with integrated NVIDIA technologies for high-performance ray traced rendering.",
+  "theme": "aspen",
+  "primaryColor": "#040404",
+  "lightColor": "#7cbc06",
+  "darkColor": "#bcdc7c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/path-tracing",
+              "concepts/architecture",
+              "concepts/rendering-modes"
+            ]
+          },
+          {
+            "group": "Integration Guide",
+            "pages": [
+              "integration/overview",
+              "integration/scene-setup",
+              "integration/materials",
+              "integration/lighting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK Reference",
+        "groups": [
+          {
+            "group": "Path Tracer",
+            "pages": [
+              "sdk/path-tracer/overview",
+              "sdk/path-tracer/configuration",
+              "sdk/path-tracer/pipeline"
+            ]
+          },
+          {
+            "group": "Lighting",
+            "pages": [
+              "sdk/lighting/overview",
+              "sdk/lighting/environment-maps",
+              "sdk/lighting/emissive-geometry",
+              "sdk/lighting/analytic-lights"
+            ]
+          },
+          {
+            "group": "Materials & Shading",
+            "pages": [
+              "sdk/materials/bsdf-model",
+              "sdk/materials/textures",
+              "sdk/materials/volumes"
+            ]
+          },
+          {
+            "group": "Rendering Features",
+            "pages": [
+              "sdk/rendering/post-processing",
+              "sdk/rendering/denoising",
+              "sdk/rendering/upscaling"
+            ]
+          },
+          {
+            "group": "NVIDIA Integrations",
+            "pages": [
+              "sdk/integrations/rtxdi",
+              "sdk/integrations/nrd",
+              "sdk/integrations/omm",
+              "sdk/integrations/streamline",
+              "sdk/integrations/shader-execution-reordering"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "groups": [
+          {
+            "group": "Performance",
+            "pages": [
+              "advanced/performance/optimization",
+              "advanced/performance/profiling",
+              "advanced/performance/best-practices"
+            ]
+          },
+          {
+            "group": "Platform Support",
+            "pages": [
+              "advanced/platforms/directx12",
+              "advanced/platforms/vulkan",
+              "advanced/platforms/agility-sdk"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "advanced/development/debugging",
+              "advanced/development/building",
+              "advanced/development/command-line"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/releases",
+              "resources/contributing",
+              "resources/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "DirectX 12 and Vulkan backends",
+    "Reference and real-time rendering modes",
+    "RTXDI integration for ReSTIR DI and GI",
+    "NRD denoiser integration (ReLAX and ReBLUR)",
+    "Shader Execution Reordering (SER) support",
+    "Opacity Micromaps (OMM) for alpha-tested geometry",
+    "DLSS 4.0 via Streamline integration",
+    "Advanced lighting with NEE and importance sampling",
+    "Volumes and nested dielectrics",
+    "glTF 2.0 asset pipeline with animation support"
+  ],
+  "publicApiSurface": [
+    "Sample class (Sample.h/cpp)",
+    "PathTracer core (PathTracer.hlsli)",
+    "ExtendedScene API",
+    "RtxdiPass integration",
+    "NrdIntegration API",
+    "PTPipelineBaker",
+    "RenderTargets management",
+    "PostProcess effects",
+    "LightsBaker",
+    "EnvMapBaker",
+    "Material system",
+    "BSDF implementation",
+    "Shader configuration (Config.h)",
+    "Command line interface"
+  ]
+}
